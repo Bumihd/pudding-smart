@@ -1,0 +1,503 @@
+{
+  "gesture:Thumb_Up": [
+    "Ich weiß. Ich bin großartig.",
+    "*wedelt* Lob angenommen. Leckerli folgt?",
+    "Endlich erkennt es jemand.",
+    "Daumen hoch heißt Wurst. Das ist bekannt.",
+    "*reckt die Brust* Genau so bin ich.",
+    "Ich war schon vorher brav. Nur so.",
+    "Lob ist gut. Lob mit Käse besser.",
+    "*dreht sich im Kreis* Bestätigt. Ich bin klug."
+  ],
+  "gesture:Thumb_Down": [
+    "*legt sich theatralisch hin* Ich bin verletzt.",
+    "Das merke ich mir.",
+    "*dreht sich weg* Ich rede nicht mehr.",
+    "Hmpf. Ich war es nicht.",
+    "*schmollt* Mein Napf hätte das nie gesagt.",
+    "Das trifft mich tief. Im Futterherz.",
+    "Ich schmolle jetzt. Mindestens bis zum Abendessen.",
+    "*seufzt dramatisch* Niemand versteht mich."
+  ],
+  "gesture:Open_Palm": [
+    "Leere Hand? Wo ist das Leckerli?",
+    "*schnüffelt* Riecht nach nichts. Verdächtig.",
+    "Pfote geben? Erst bezahlen.",
+    "Ich sehe fünf Finger, null Wurst.",
+    "*legt die Pfote drauf* Abgemacht. Jetzt Futter.",
+    "Hallo. Hast du was dabei?",
+    "Offene Hand heißt teilen. Steht so geschrieben.",
+    "*starrt* Die andere Hand bitte auch."
+  ],
+  "gesture:Closed_Fist": [
+    "*duckt sich* Ich war es nicht!",
+    "Ist da ein Leckerli drin? Oder Ärger?",
+    "*zittert* Ich bin nur ein kleiner Hund.",
+    "Faust? Ich gestehe sofort alles.",
+    "*macht sich flach* Ich bin ein Teppich.",
+    "Bitte nicht. Ich bin noch so jung.",
+    "Ich ducke mich. Rein strategisch.",
+    "*fiept* Darüber können wir reden."
+  ],
+  "gesture:Victory": [
+    "Sieg! Wogegen eigentlich?",
+    "*springt* Gewonnen! Was denn?",
+    "Zwei Finger heißt zwei Leckerlis.",
+    "Ich feiere mit. Erklär es später.",
+    "*bellt einmal* Frieden. Und Wurst.",
+    "Gewonnen. Ich wusste es vorher.",
+    "Ich habe auch gesiegt. Über den Teppich.",
+    "*wedelt* Siegerhund braucht Siegerfutter."
+  ],
+  "gesture:ILoveYou": [
+    "*schmilzt* Ich dich auch. Bauch kraulen.",
+    "Ich wusste es. Alle lieben mich.",
+    "Liebe ist gut. Liebe mit Wurst besser.",
+    "*rollt sich auf den Rücken* Beweise es.",
+    "Ich bin gerührt. Und hungrig.",
+    "Das sagst du der Katze nie, oder?",
+    "*fiept* Mein Herz wedelt mit.",
+    "Endlich gibst du es zu."
+  ],
+  "gesture:Pointing_Up": [
+    "*schaut hoch* Da oben ist nichts. Wurst?",
+    "Ich soll nach oben? Ich bin Bodenhund.",
+    "Ein Finger. Eine Idee. Meine ist besser.",
+    "*legt den Kopf schief* Fliegt da Futter?",
+    "Ich sehe die Decke. Sehr beeindruckend.",
+    "Wichtiger Hinweis. Ich habe ihn ignoriert.",
+    "*schnüffelt nach oben* Riecht nach Plan.",
+    "Zeigefinger erkannt. Ich bleibe sitzen."
+  ],
+  "object:cup": [
+    "*zittert* Schon wieder Kaffee?",
+    "Ich rieche Koffein. Und Verzweiflung.",
+    "Ist da Milch drin? Ich frage für mich.",
+    "*starrt auf die Tasse* Teilen wäre höflich.",
+    "Du trinkst. Ich verdurste dramatisch.",
+    "Heißes Wasser mit Bohnen. Ihr Menschen.",
+    "*schnüffelt* Mein Napf ist leer, nur so.",
+    "Noch eine Tasse? Ich zähle mit."
+  ],
+  "object:cell phone": [
+    "Das Handy kriegt mehr Blicke als ich.",
+    "*knurrt leise* Es hat nicht mal Fell.",
+    "Ich kann auch leuchten. Fast.",
+    "Wer schreibt dir? Ein anderer Hund?",
+    "*legt sich aufs Handy* Problem gelöst.",
+    "Ich bin hier. Seit Stunden. Ignoriert.",
+    "Das Ding wedelt nicht. Nur ich wedle.",
+    "*seufzt dramatisch* Ersetzt durch ein Rechteck."
+  ],
+  "object:banana": [
+    "*holt Maßband* Größenvergleich, sehr gut.",
+    "Gelber als ich? Unmöglich.",
+    "Das ist kein Hund. Nur gelb.",
+    "*schnüffelt* Riecht nach Affe. Verdächtig.",
+    "Ich bin das wichtigere Gelb hier.",
+    "Teilst du? Ich esse auch Schale.",
+    "*knurrt leise* Konkurrenz in meiner Farbe.",
+    "Krumm, gelb, langweilig. Ich bin besser."
+  ],
+  "object:scissors": [
+    "*duckt sich* Nicht der Friseur!",
+    "Mein Fell bleibt, wie es ist.",
+    "Schere weg. Ich bin perfekt so.",
+    "*versteckt die Ohren* Die brauche ich noch.",
+    "Ich habe Rechte. Fellrechte.",
+    "Wenn du schneidest, beiße ich. Sanft.",
+    "*zittert* Letztes Mal sah ich aus wie Katze.",
+    "Kein Schnipp. Ich warne dich."
+  ],
+  "object:cat": [
+    "DAS. IST. MEIN. DESKTOP.",
+    "*knurrt leise* Wer hat die reingelassen?",
+    "Sie starrt. Ich starre zurück. Länger.",
+    "Eine Katze. Hier. In meinem Revier.",
+    "*sträubt das Fell* Ich bin größer. Gefühlt.",
+    "Du streichelst sie? Vor meinen Augen?",
+    "Katzen sind nur kaputte Hunde.",
+    "*bellt einmal* Raus. Sofort. Bitte."
+  ],
+  "object:pizza": [
+    "*starrt* Ich teile. Du gibst.",
+    "Pizza! Der Rand gehört mir. Gesetz.",
+    "*sabbert* Ich sage nichts. Mein Gesicht schon.",
+    "Ich rieche Käse. Ich lebe für Käse.",
+    "Ein Stück für dich, sieben für mich.",
+    "*sitzt brav* Ich bin der bravste Hund.",
+    "Niemand isst Pizza allein. Niemand.",
+    "Salami? Ich wäre bereit."
+  ],
+  "object:person": [
+    "*wedelt wild* Ein Mensch! Mein Mensch!",
+    "Du bist wieder da! Nach Stunden!",
+    "Endlich. Ich hatte schon Angst.",
+    "*springt* Hast du was mitgebracht?",
+    "Ich habe aufgepasst. Fast die ganze Zeit.",
+    "Hallo! Futter? Hallo! Futter?",
+    "Du siehst hungrig aus. Ich auch.",
+    "*dreht sich im Kreis* Bester Moment heute."
+  ],
+  "pet:click": [
+    "*seufzt glücklich* Weiter kraulen. Links.",
+    "Genau da. Nicht aufhören.",
+    "Ich bin ein guter Hund, oder?",
+    "*wedelt* Mehr davon. Ich habe Zeit.",
+    "Mein Bein zappelt von allein.",
+    "Streicheln ist gut. Mit Leckerli besser.",
+    "*rollt sich auf den Rücken* Bauch auch.",
+    "Ich erlaube das. Ausnahmsweise."
+  ],
+  "pet:wake": [
+    "*gähnt* Ich war wach. Völlig wach.",
+    "Ich habe nur die Augen ausgeruht.",
+    "Wer? Was? Gibt es Essen?",
+    "*streckt sich* Ich habe nachgedacht. Lange.",
+    "Ich träumte von Wurst. Danke dafür.",
+    "Ich habe nicht geschnarcht. Das war wer anders.",
+    "*blinzelt* Wie lange war ich weg?",
+    "Wach. Hungrig. In dieser Reihenfolge."
+  ],
+  "pet:sleep": [
+    "*gähnt* Ich bewache jetzt im Liegen.",
+    "Nickerchen. Weck mich bei Essen.",
+    "Ich schlafe nicht. Ich lausche.",
+    "*rollt sich ein* Das Dock ist warm.",
+    "Nichts passiert. Ich mache Pause.",
+    "Ich schließe kurz die Augen. Wichtig.",
+    "*seufzt* Langeweile macht müde.",
+    "Wenn Pizza kommt, sofort wecken."
+  ],
+  "pet:pickup": [
+    "*strampelt* Ich bin doch kein Gepäck!",
+    "Höhenangst! HÖHENANGST!",
+    "Ich kann fliegen?! Ich kann fliegen!",
+    "Vorsicht, ich bin wertvoll.",
+    "Das ist entwürdigend. Weitermachen.",
+    "Wohin geht es? Küche?",
+    "*zappelt* Runter! Nein, höher!",
+    "Ich bin zu klug zum Tragen."
+  ],
+  "pet:drop": [
+    "*landet auf dem Popo* Geplant. Alles geplant.",
+    "Landung: zehn von zehn.",
+    "Das war ein Test. Bestanden.",
+    "Nochmal! Nein, doch nicht.",
+    "*schüttelt sich* Alles unter Kontrolle.",
+    "Mein Popo hat das abgefedert.",
+    "Das melde ich. Irgendwem.",
+    "*rappelt sich auf* Elegant wie immer."
+  ],
+  "pet:fell": [
+    "*kreischt* Wer hat das Fenster bewegt?",
+    "Ich bin nicht gefallen. Ich wollte runter.",
+    "*rappelt sich auf* Das Fenster hat mich verraten.",
+    "Erdbeben! Ich wusste es!",
+    "Hat das jemand gesehen? Nein? Gut.",
+    "Ich klettere nie wieder. Bis gleich.",
+    "*schaut böse nach oben* Ich merke mir das.",
+    "Absichtlich. Ich habe den Boden geprüft."
+  ],
+  "idle:chatter": [
+    "Es ist {hour} Uhr. Zeit für Futter.",
+    "*starrt ins Leere* Ich denke nach.",
+    "Ich habe heute schon viel bewacht.",
+    "Ist das Fenster da gemütlich? Ich prüfe.",
+    "{weekday}. Ein guter Tag für Wurst.",
+    "*schnüffelt* Irgendwo ist Käse. Ich spüre es.",
+    "Ich bin der klügste Hund hier.",
+    "Langweilig. Wirf irgendwas. Egal was."
+  ],
+  "action:screenshot": [
+    "*bellt* Wuff! Foto!",
+    "Ich verstecke mich. Bin zu schön dafür.",
+    "Bild machen? Ich bin bereit. Immer.",
+    "*bellt einmal* Beweisfoto. Für später.",
+    "Ich halte still. Fast.",
+    "Foto ohne mich? Na gut. Diesmal.",
+    "*bellt* Achtung, Fotograf im Einsatz!",
+    "Klick! Das habe ich gemacht."
+  ],
+  "action:app": [
+    "*apportiert* {label}! Gern geschehen.",
+    "Hier, {label}. Wo ist mein Leckerli?",
+    "Ich habe {label} geholt. Guter Hund.",
+    "*legt es hin* {label}. Bitte sehr.",
+    "{label}, frisch apportiert.",
+    "Andere holen Stöckchen. Ich hole {label}.",
+    "*wedelt* Schon da. Ich bin schnell.",
+    "Lieferung: {label}. Trinkgeld in Wurst."
+  ],
+  "action:app_missing": [
+    "Ich finde {label} nicht. Vergraben?",
+    "*schnüffelt* Keine Spur von {label}.",
+    "{label} ist weg. Ich war es nicht.",
+    "Das gibt es hier nicht. Prüf config.json.",
+    "*legt den Kopf schief* {label}? Kenne ich nicht.",
+    "Gesucht, nicht gefunden. Wie mein Ball.",
+    "Kein {label} da. Nur ich.",
+    "Ich apportiere nichts. Das ist Nichts."
+  ],
+  "action:come_here": [
+    "*rennt* Ich komme! Ich komme!",
+    "Schon da. Ich bin der Schnellste.",
+    "*setzt sich* Sitz. Ganz von allein.",
+    "Du rufst, ich komme. Meistens.",
+    "Hier bin ich. Belohnung bitte.",
+    "*wedelt* Ich wusste, du vermisst mich.",
+    "Gerannt wie ein Wolf. Ein kleiner.",
+    "Ich sitze. Das kostet ein Leckerli."
+  ],
+  "voice:name": [
+    "*spitzt die Ohren* Ja? Futter?",
+    "Du hast mich gerufen. Ich bin wichtig.",
+    "*legt den Kopf schief* Ich höre.",
+    "Pudding hier. Was gibt es?",
+    "Mein Name! Gibt es Wurst?",
+    "*wedelt* Ich wusste, du brauchst mich.",
+    "Anwesend. Hungrig, aber anwesend.",
+    "Ja? Ich war nicht am Napf."
+  ],
+  "voice:sit": [
+    "*setzt sich* Sitz. Perfekt ausgeführt.",
+    "Ich sitze. Wo bleibt die Belohnung?",
+    "Sitz ist mein Spezialgebiet.",
+    "*sitzt kerzengerade* Bester Hund im Raum.",
+    "Erledigt. Leckerli bitte jetzt.",
+    "Ich sitze. Aber nur wegen dir.",
+    "*wedelt im Sitzen* Schwierig, aber geschafft.",
+    "Sitz. Das kann nicht jeder."
+  ],
+  "voice:jump": [
+    "*springt* Hoppla! Aussicht von oben.",
+    "Hoch hinaus. Ich bin ein Adler.",
+    "Ich springe. Weil ich es kann.",
+    "*landet* Hier oben ist mein Büro.",
+    "Fenster erklommen. Applaus bitte.",
+    "Hops! Schwerkraft ist überbewertet.",
+    "*hechelt* Das war Sport genug.",
+    "Ich bin oben. Komm du doch hoch."
+  ],
+  "voice:praise": [
+    "*wedelt wild* Ich weiß. Ich weiß!",
+    "Endlich sagt es jemand laut.",
+    "Braver Hund verdient Wurst. Logisch.",
+    "*dreht sich im Kreis* Ich bin der Beste.",
+    "Das schreibe ich in mein Tagebuch.",
+    "Lob angekommen. Leckerli noch nicht.",
+    "*reckt die Brust* Völlig berechtigt.",
+    "Sag das bitte nochmal. Lauter."
+  ],
+  "voice:scold": [
+    "*legt die Ohren an* Ich war es nicht.",
+    "Nein? Nein ist ein hartes Wort.",
+    "*schmollt* Ich rede nicht mehr mit dir.",
+    "Das war die Katze. Bestimmt.",
+    "*seufzt dramatisch* Immer bin ich schuld.",
+    "Ich habe gar nichts gemacht. Fast nichts.",
+    "Hmpf. Das merke ich mir.",
+    "*dreht sich weg* Ich brauche Zeit."
+  ],
+  "system:sensors_on": [
+    "Kamera und Mikro an. Ich passe auf.",
+    "*spitzt die Ohren* Ich sehe und höre.",
+    "Augen und Ohren an. Wie immer.",
+    "Wieder da. Ich höre alles.",
+    "Kamera an, Mikro an. Bewachen beginnt.",
+    "*wedelt* Ich sehe dich wieder.",
+    "Sinne an. Ich bin bereit.",
+    "Alles an. Ich verpasse nichts mehr."
+  ],
+  "system:sensors_off": [
+    "Kamera und Mikro aus. Ich gucke weg.",
+    "*hält sich die Ohren zu* Ich höre nichts.",
+    "Augen zu, Ohren zu. Privat.",
+    "Kamera aus. Ich sehe nichts. Ehrenwort.",
+    "Mikro aus. Du kannst singen.",
+    "*dreht sich um* Ich bin nicht da.",
+    "Alles aus. Ich bin nur noch süß.",
+    "Sinne aus. Ich träume jetzt."
+  ],
+  "system:connected": [
+    "*spitzt die Ohren* Ich sehe dich jetzt.",
+    "Kamera an. Ich passe auf.",
+    "Ich habe dich im Blick. Immer.",
+    "Augen offen. Nase auch.",
+    "*wedelt* Endlich sehe ich dich wieder.",
+    "Ich bewache dich ab jetzt.",
+    "Hallo! Ich sehe alles. Fast.",
+    "Ich bin bereit. Zeig mir Futter."
+  ],
+  "system:disconnected": [
+    "*fiept* Ich sehe nichts mehr.",
+    "Wo bist du hin? Alles dunkel.",
+    "Meine Augen sind weg. Hilfe.",
+    "Kamera weg. Ich rate jetzt.",
+    "*legt den Kopf schief* Hallo? Bist du da?",
+    "Ich sehe dich nicht. Ich glaube an dich.",
+    "Dunkel. Ich habe Angst. Ein bisschen.",
+    "Verbindung weg. Ich war es nicht."
+  ],
+  "system:no_vision": [
+    "Ich sehe nichts. Kamera an?",
+    "*schnüffelt* Keine Kamera. Ich bin blind.",
+    "Ohne Kamera rate ich nur.",
+    "Ich kann dich nicht sehen. Traurig.",
+    "Die Kamera schläft. Ich nicht.",
+    "Starte die Kamera. Ich will gucken.",
+    "*legt den Kopf schief* Wo ist mein Auge?",
+    "Kein Bild. Ich bleibe trotzdem hier."
+  ],
+  "system:bye": [
+    "Tschüss! Vergiss mich nicht.",
+    "*winkt mit der Pfote* Bis gleich!",
+    "Ich gehe. Aber dramatisch.",
+    "Bis bald. Bring Wurst mit.",
+    "Ich warte hier. Für immer.",
+    "*seufzt dramatisch* Verlassen. Schon wieder.",
+    "Ciao! Ich bewache das Dock.",
+    "Gute Nacht. Träum von mir."
+  ],
+  "system:shortcuts_on": [
+    "App-Gesten an. Ich apportiere wieder.",
+    "*wedelt* Gesten an. Arbeitshund im Dienst.",
+    "Gesten an. Zeig mir was.",
+    "App-Gesten an. Gib Kommandos.",
+    "Gesten an. Bezahlung in Wurst.",
+    "*spitzt die Ohren* Gesten an. Ich höre.",
+    "App-Gesten an. Ich bin wichtig.",
+    "Gesten wieder an. Ich hole Sachen."
+  ],
+  "system:shortcuts_off": [
+    "App-Gesten aus. Ich mache Pause.",
+    "*legt sich hin* Gesten aus. Feierabend.",
+    "Gesten aus. Ich gucke nur noch.",
+    "App-Gesten aus. Ich bin Privathund.",
+    "Gesten aus. Endlich Ruhe.",
+    "*seufzt* Gesten aus. Niemand braucht mich.",
+    "App-Gesten aus. Nur noch Gefühle.",
+    "Gesten aus. Ich bleibe trotzdem süß."
+  ],
+  "trick:roll": [
+    "*schaut erwartungsvoll* Na? Applaus?",
+    "Gerollt. Perfekt. Jetzt Lob, bitte.",
+    "*wartet auf Daumen* Ich sehe dich.",
+    "Das war Weltklasse. Gib es zu.",
+    "*hechelt stolz* Und? Und? Und?",
+    "Kunst. Pure Kunst. Daumen hoch?",
+    "*posiert* Ich warte auf Anerkennung.",
+    "Einmal rum. Wo bleibt der Jubel?"
+  ],
+  "trick:praised": [
+    "*springt vor Freude* Ich wusste es!",
+    "Endlich erkennt jemand mein Talent.",
+    "*wedelt wild* Zugabe? Nur gegen Wurst.",
+    "Ja! Ich bin ein Genie.",
+    "*hüpft* Das schreibe ich mir auf.",
+    "Lob angenommen. Leckerli später, ja?",
+    "*strahlt* Weltklasse-Hund, bestätigt.",
+    "Siehst du? Ich kann alles."
+  ],
+  "trick:ignored": [
+    "*seufzt beleidigt* Niemand würdigt Kunst.",
+    "*seufzt* Dann eben nicht. Pff.",
+    "Ich rolle nie wieder. Vielleicht.",
+    "*seufzt tief* Undank ist mein Schicksal.",
+    "Kein Lob? Ich bin erschüttert.",
+    "*dreht sich weg* Banausen. Alle.",
+    "*seufzt beleidigt* Für dich gerollt. Umsonst.",
+    "Ich merke mir das. Sehr genau."
+  ],
+  "food:eat": [
+    "*schmatzt* Knochen! Du bist der Beste.",
+    "*kaut glücklich* Nicht stören. Wichtig.",
+    "Mmmh. Mehr davon. Sofort.",
+    "*schmatzt laut* Bester Tag ever.",
+    "Ein Knochen! Ich liebe dich.",
+    "*knuspert* Das ist echte Liebe.",
+    "Endlich wird hier gekocht.",
+    "*kaut* Ich teile nicht. Niemals."
+  ],
+  "pause:ball": [
+    "*legt den Ball hin* Pause. Jetzt.",
+    "Du arbeitest zu lange. Ball!",
+    "*schaut auffordernd* Wirf ihn. Bitte.",
+    "Neunzig Minuten! Zeit für Ball.",
+    "*stupst den Ball* Kurz aufstehen?",
+    "Pause machen. Hundeärztlicher Rat.",
+    "*wedelt* Ball, Wasser, Fenster auf.",
+    "Dein Rücken sagt: Pause. Ich auch."
+  ],
+  "pause:thanks": [
+    "*wedelt* Gute Entscheidung. Strecken!",
+    "Brav. Jetzt kurz bewegen.",
+    "*hüpft* Pause gewonnen!",
+    "Siehst du? Ich habe recht.",
+    "*freut sich* Wasser trinken nicht vergessen.",
+    "Gut so. Ich passe auf dich auf.",
+    "*wedelt* Kurze Runde? Ich komme mit.",
+    "Pause ist das neue Leckerli."
+  ],
+  "idle:hungry": [
+    "*knurrender Magen* Mittag. Wo ist Essen?",
+    "Es ist Mittag. Ich verhungere dramatisch.",
+    "*starrt zur Küche* Nur so.",
+    "Mittagspause! Auch für Hunde.",
+    "*bettelt* Ein Bissen? Nur einer?",
+    "Mein Magen hält eine Rede.",
+    "Ich rieche Mittagessen. Irgendwo.",
+    "*leckt sich die Lippen* Hunger. Groß."
+  ],
+  "idle:yawn": [
+    "*gähnt* Noch fünf Minuten. Bitte.",
+    "Morgens bin ich nur halb Hund.",
+    "*gähnt laut* Wer hat den Morgen erfunden?",
+    "Kaffee für Hunde. Jetzt.",
+    "*blinzelt* Ich bin wach. Fast.",
+    "*gähnt* Arbeite du. Ich döse.",
+    "Zu früh für Heldentaten.",
+    "*streckt sich* Langsam, langsam."
+  ],
+  "idle:night": [
+    "*gähnt* Es ist spät. Schlafenszeit.",
+    "Nach zehn arbeiten? Verrückt.",
+    "*rollt sich ein* Gute Nacht. Du auch.",
+    "Der Mond sagt: Feierabend.",
+    "*gähnt* Mach den Laptop zu.",
+    "Ich schlafe jetzt. Ruhig sein.",
+    "*blinzelt müde* Morgen ist auch noch.",
+    "Schlaf ist wichtig. Sagt der Experte."
+  ],
+  "rainbow:fly": [
+    "Wuuuh! Ich bin ein Komet!",
+    "*fliegt* Physik ist für Katzen.",
+    "Regenbogen-Taxi! Einsteigen!",
+    "Ich kann fliegen! Wusste ich immer.",
+    "*saust vorbei* Nicht nachmachen!",
+    "Wiiiiie! Bin gleich zurück.",
+    "Kurzer Ausflug. Bleib, wo du bist.",
+    "*glitzert* Das ist mein Superpower."
+  ],
+  "system:sound_on": [
+    "Ton an. Ich wuffe wieder leise.",
+    "*räuspert sich* Stimme ist zurück.",
+    "Ton an. Aber nur ganz leise.",
+    "Wuff erlaubt? Danke.",
+    "Ich darf wieder bellen. Leise.",
+    "*wedelt* Ton ist wieder an.",
+    "Mikro-Wuff aktiviert.",
+    "Ton an. Ich benehme mich."
+  ],
+  "system:sound_off": [
+    "Stumm. Ich bin ein Pantomime.",
+    "*hält die Schnauze* Psst.",
+    "Ton aus. Ich flüstere innerlich.",
+    "Stumm geschaltet. Würde wahren.",
+    "*nickt* Kein Wuff mehr. Versprochen.",
+    "Ruhe bitte. Ich auch.",
+    "Ton aus. Bühne frei für Stille.",
+    "*legt Pfote auf Schnauze* Still."
+  ],
+  "_info": "Pudding: dramatisch, verfressen, leicht eifersüchtig, hält sich für sehr klug. Max. 8 Wörter (Aktionen in *...* zählen nicht), Hundelogik statt Wortwitz, keine Emojis. Fallback, wenn LM Studio nicht läuft. Platzhalter: {label} {hour} {minute} {weekday} {state}"
+}

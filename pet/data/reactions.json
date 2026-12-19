@@ -1,0 +1,26 @@
+{
+  "gesture:Thumb_Up":    { "state": "happy",   "duration": 4 },
+  "gesture:Thumb_Down":  { "state": "sulk",    "duration": 6 },
+  "gesture:Open_Palm":   { "state": "happy",   "duration": 3 },
+  "gesture:Closed_Fist": { "state": "cower",   "duration": 4 },
+  "gesture:Victory":     { "state": "happy",   "duration": 4 },
+  "gesture:ILoveYou":    { "state": "happy",   "duration": 6 },
+  "gesture:Pointing_Up": { "state": "sit",     "duration": 4 },
+
+  "object:cup":          { "state": "beg",     "duration": 4 },
+  "object:cell phone":   { "state": "jealous", "duration": 6 },
+  "object:banana":       { "state": "beg",     "duration": 5 },
+  "object:scissors":     { "state": "scared",  "duration": 5 },
+  "object:cat":          { "state": "jealous", "duration": 7 },
+  "object:pizza":        { "state": "beg",     "duration": 7 },
+  "object:person":       { "state": "happy",   "duration": 4 },
+
+  "pet:click":           { "state": "happy",   "duration": 3 },
+  "pet:wake":            { "state": "idle",    "duration": 3 },
+
+  "system:disconnected": { "state": "sad",     "duration": 3 },
+  "system:shortcuts_on": { "state": "happy",   "duration": 2 },
+  "system:shortcuts_off":{ "state": "sit",     "duration": 3 },
+  "system:sensors_on":   { "state": "happy",   "duration": 2 },
+  "system:sensors_off":  { "state": "sit",     "duration": 3 }
+}

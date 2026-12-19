@@ -1,0 +1,2 @@
+Alle Sounds in diesem Ordner wurden mit art/generate_sounds.py synthetisiert.
+Kein fremdes Audiomaterial. Lizenz: CC0 1.0 (gemeinfrei).

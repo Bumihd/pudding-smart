@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+vision/.venv/
+vision/models/
+*.pt
+pet/.godot/
+pet/**/*.import
+art/preview.png
+art/preview/
+llm-vergleich.md

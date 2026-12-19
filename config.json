@@ -1,0 +1,180 @@
+{
+  "_info": "Gesten-Shortcuts. Gelesen von vision (Entprellung), dog-desktop (Hotkey) und dem Hund (Aktionen). Nach Änderungen ./start.sh neu starten.",
+  "shortcuts": {
+    "_info": "App-Gesten (screenshot, open_app) lassen sich per Hotkey ein- und ausschalten. Ausgeschaltet reagiert der Hund nur noch, wie bei allen anderen Gesten.",
+    "enabled": true,
+    "hotkey": "ctrl+alt+cmd+g",
+    "stable_s": 1.0,
+    "cooldown_s": 10
+  },
+  "gestures": {
+    "_info": "action: screenshot | open_app (mit app) | come_here | react. stable_s überschreibt die Haltezeit. Gesten ohne Eintrag und react: 1 s stabil, 60 s Cooldown.",
+    "Victory": {
+      "action": "screenshot"
+    },
+    "Thumb_Up": {
+      "action": "open_app",
+      "app": "Microsoft Edge"
+    },
+    "ILoveYou": {
+      "action": "open_app",
+      "app": "Microsoft Teams"
+    },
+    "Pointing_Up": {
+      "action": "open_app",
+      "app": "Microsoft Outlook"
+    },
+    "Open_Palm": {
+      "action": "come_here",
+      "stable_s": 1.5
+    },
+    "Closed_Fist": {
+      "action": "react"
+    },
+    "Thumb_Down": {
+      "action": "react"
+    },
+    "Circle": {
+      "action": "trick_roll",
+      "cooldown_s": 45,
+      "_info": "Zeigefinger ausstrecken (andere Finger eingeklappt) und gut eine volle Runde kreisen lassen"
+    }
+  },
+  "screenshot": {
+    "_info": "screencapture -i: Bereich oder Fenster wählen, Esc bricht ab. Leerer Ordner = Schreibtisch.",
+    "folder": ""
+  },
+  "voice": {
+    "_info": "Wort-Erkennung, lokal mit faster-whisper. Kommandos brauchen das Weckwort: 'Pudding, komm her'. Nur der Name: Pudding schaut her. action wie bei gestures, dazu sit | nap | jump | praise | scold. Screenshot und Apps folgen dem App-Gesten-Hotkey.",
+    "enabled": true,
+    "wake_word": "Pudding",
+    "require_wake_word": true,
+    "model": "small",
+    "commands": {
+      "komm her": {
+        "action": "come_here"
+      },
+      "sitz": {
+        "action": "sit"
+      },
+      "platz": {
+        "action": "nap"
+      },
+      "spring": {
+        "action": "jump"
+      },
+      "braver hund": {
+        "action": "praise"
+      },
+      "nein": {
+        "action": "scold"
+      },
+      "foto": {
+        "action": "screenshot"
+      },
+      "screenshot": {
+        "action": "screenshot"
+      },
+      "outlook": {
+        "action": "open_app",
+        "app": "Microsoft Outlook"
+      },
+      "mails": {
+        "action": "open_app",
+        "app": "Microsoft Outlook"
+      },
+      "teams": {
+        "action": "open_app",
+        "app": "Microsoft Teams"
+      },
+      "edge": {
+        "action": "open_app",
+        "app": "Microsoft Edge"
+      },
+      "browser": {
+        "action": "open_app",
+        "app": "Microsoft Edge"
+      },
+      "rolle": {
+        "action": "roll"
+      },
+      "regenbogen": {
+        "action": "fly"
+      },
+      "flieg": {
+        "action": "fly"
+      }
+    }
+  },
+  "sensors": {
+    "_info": "Hotkey schaltet Kamera und Mikrofon zusammen ab und wieder an (Kamera-Lämpchen und Mikrofon-Punkt gehen aus).",
+    "enabled": true,
+    "hotkey": "ctrl+alt+cmd+m"
+  },
+  "diagnose": {
+    "_info": "Diagnose-Fenster: zeigt live, was Kamera und Mikrofon erkennen und warum Pudding etwas tut. Nur Anzeige, es wird nichts gespeichert.",
+    "enabled": false,
+    "hotkey": "ctrl+alt+cmd+d"
+  },
+  "objects": {
+    "_info": "Gegenstandserkennung (YOLO). min_conf: ab welcher Sicherheit ein Gegenstand zählt (0.25 = empfindlich, 0.5 = streng). stable_s: so lange sichtbar bis Pudding reagiert. min_area: Mindestgröße im Bild (0.012 = 1,2 %), damit Kleinkram im Hintergrund nicht zählt. cooldown_s: Pause pro Gegenstand. gap_s: so lange darf er kurz verschwinden, ohne dass die Zeit neu startet.",
+    "min_conf": 0.35,
+    "min_conf_per_class": {
+      "person": 0.5,
+      "cup": 0.55
+    },
+    "min_area": 0.012,
+    "stable_s": 1.0,
+    "cooldown_s": 30,
+    "gap_s": 1.0
+  },
+  "home": {
+    "_info": "Puddings Zuhause am unteren Rand, als Anteil der Bildschirmbreite (0 = links, 1 = rechts). Dort läuft und schläft er meistens, auf Fenster springt er nur in der Nähe.",
+    "from": 0.88,
+    "to": 1.0
+  },
+  "sound": {
+    "_info": "Nur zwei leise Geräusche: 'wuff wuff' bei Komm her, ein kleines Fiepen beim Klick auf den Hund. Hotkey schaltet stumm. In Meetings (fremdes Programm nimmt vom Mikrofon auf) automatisch stumm.",
+    "enabled": true,
+    "volume": 0.2,
+    "hotkey": "ctrl+alt+cmd+s",
+    "mute_in_meetings": true,
+    "click_sound_cooldown_s": 8
+  },
+  "break": {
+    "_info": "Pausen-Erinnerung: nach after_min Minuten ohne Pause (pause_min ohne Maus/Tastatur) bringt Pudding einen Ball. Danach alle repeat_min erneut.",
+    "enabled": true,
+    "after_min": 90,
+    "pause_min": 5,
+    "repeat_min": 30
+  },
+  "daily": {
+    "_info": "Tagesrhythmus (Uhrzeit, 24 h): morgens verschlafen, mittags hungrig, abends müde.",
+    "enabled": true,
+    "morning": [
+      6,
+      10
+    ],
+    "lunch": [
+      11.5,
+      13.5
+    ],
+    "night_from": 22
+  },
+  "rainbow": {
+    "_info": "Ab und zu fliegt Pudding mit Regenbogen quer über den Bildschirm. Abstand in Minuten (zufällig dazwischen).",
+    "enabled": true,
+    "every_min": [
+      25,
+      60
+    ]
+  },
+  "tricks": {
+    "_info": "Rolle: Zeigefinger in der Luft kreisen lassen, Chat '/rolle' oder Sprachbefehl. Danach wartet er praise_window_s Sekunden auf Daumen hoch.",
+    "praise_window_s": 5
+  },
+  "speech": {
+    "_info": "Höchstens ein Spruch in diesem Abstand, sonst nur Animation. Ausnahmen: Hotkey-Rückmeldung und Tschüss.",
+    "min_interval_s": 180
+  }
+}
